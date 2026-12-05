@@ -1,55 +1,166 @@
-I'm Jatin Singh, a PHP web developer with over three years of experience building dynamic, responsive, and user-friendly websites. I work out of Delhi NCR.
+<p align="center">
+  <img src="./assets/banner.svg" alt="Jatin Singh - PHP, Laravel, WordPress, React JS Developer" width="100%"/>
+</p>
 
-My area of expertise is developing back-end and front-end web solutions that assist companies in building a powerful online presence. HTML/CSS, JavaScript/jQuery, React JS, Bootstrap, Core PHP, and CodeIgniter are among the technologies in which I am proficient. I concentrate on creating aesthetically pleasing websites that are also incredibly functional, search engine optimized, and scalable.
+<p align="center">
+  <a href="https://singhjatin08.github.io/developerJatin/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Jatin+%F0%9F%91%8B;PHP+%2B+Laravel+Developer;WordPress+Developer+%26+Optimizer;React+JS+%2B+Responsive+UI;I+turn+ideas+into+fast%2C+scalable+websites" alt="Typing animation" />
+  </a>
+</p>
 
-I can create captivating interfaces and optimize visual components for web applications thanks to my expertise in Photoshop and creative edge in UI/UX design. My strategy is always focused on the user, with the goal of providing smooth and intuitive experiences on all platforms.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=singhjatin08&label=Profile+Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Based_in-Delhi_NCR-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Delhi NCR"/>
+  <img src="https://img.shields.io/badge/Open_to-Freelance_%26_Projects-22c55e?style=for-the-badge" alt="Open to work"/>
+</p>
 
-I constantly research new tools and technologies to improve my skills and keep up with the most recent trends in web development in my spare time. Please get in touch with me if you want to create a website that blends excellent design with reliable back-end functionality.
+---
 
-Proficiency:
+## 👨‍💻 About Me
 
-Front-end technologies (knowledgeable in JavaScript, HTML, CSS, React, and Bootstrap)
-WordPress, WordPress Optimization, and WordPress Plugins
-Back-end development using CodeIgniter and Core PHP
-Database(SQLandMySQL)
-Hosting Server (GoDaddy, Hostinger)
-Designing UI/UX (Photoshop)
-Development of SEO-Friendly Websites
-Designing Responsively
-Upkeep and Optimization of Websites
-Enthusiastic About: Cost-effective Web Development
-Problem-Solving for Responsive User-Friendly Design
+I'm a **PHP, Laravel and WordPress web developer** with **4+ years of experience** building dynamic, responsive and user-friendly websites and web applications for businesses across real estate, e-commerce, hospitality, education and media.
 
+I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards and databases** to clean **React JS** and Bootstrap interfaces, always with a focus on speed, SEO and a smooth experience on every device.
 
-Prior Work:
+- 🔭 Currently building **CRM and CMS platforms** with Laravel, PHP and React JS
+- 🎨 I design with **Photoshop** and care about UI/UX, not just working code
+- 🔍 I build **SEO-friendly, scalable** sites that help brands grow online
+- 🌱 Always learning new tools and trends in modern web development
+- 💬 Ask me about **Laravel, CodeIgniter, WordPress optimization, payment gateways and responsive design**
 
-Payment Gateway: Registration Portals with payment gateways.
-RERA Filing: A web application for government compliance
-Shree Media: Website of the media agency 
-RV Hospitality: Services for Hospitality Products
-The Rapid Recruiters: website for recruitment service
-Marwari Horses: IT is an online store TO SHOWCASE THERE COMPANIONS.
-Engage AI: AI-driven tools for engagement
-GROWTH ITM: Development Website of the IT Training Institute (ITM)
-DR.Rajeev: The Portfolio of Doctor Rajeev Sood
+---
 
-Jatin Singh
+## 🛠️ Tech Stack
 
-PHP Web Developer
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,react,js,jquery,html,css,bootstrap,tailwind,mysql,git,github,ps&perline=7" alt="Tech stack icons"/>
+</p>
 
-+91 9205329258
+<p align="center">
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter"/>
+  <img src="https://img.shields.io/badge/REST_APIs-0f172a?style=for-the-badge&logo=postman&logoColor=ff6c37" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Payment_Gateways-635bff?style=for-the-badge&logo=stripe&logoColor=white" alt="Payment gateways"/>
+  <img src="https://img.shields.io/badge/SEO-16a34a?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="SEO"/>
+  <img src="https://img.shields.io/badge/Hostinger-673de6?style=for-the-badge&logo=hostinger&logoColor=white" alt="Hostinger"/>
+  <img src="https://img.shields.io/badge/GoDaddy-1bdbdb?style=for-the-badge&logo=godaddy&logoColor=black" alt="GoDaddy"/>
+</p>
 
-LinkedIn: [Jatin Singh | PHP WEB DEVELOPER IN DELHI NCR](https://www.youtube.com%2F@www.youtube.com/@roaming_views)
+| Area | What I use |
+|------|-----------|
+| **Backend** | Core PHP, Laravel, CodeIgniter, RESTful APIs, authentication and validation |
+| **WordPress** | Custom sites, plugins, theme customization, speed optimization |
+| **Frontend** | React JS, JavaScript (ES6+), jQuery, AJAX/JSON, HTML5, CSS3, Bootstrap, Tailwind CSS |
+| **Database** | MySQL, database design, query optimization |
+| **Design** | Photoshop, UI/UX, responsive layouts |
+| **Deployment** | Git/GitHub, GoDaddy, Hostinger, live code deployment |
 
-Portfolio : [Best Web/PHP Developer in Delhi NCR](https://singhjatin08.github.io/developerJatin/)
+---
 
-Facebook : [Jatin Singh](https://www.facebook.com/singhjatin08)
+## 🚀 Featured Projects
 
-Instagram : [Login • Instagram](https://www.instagram.com/roaming_views_official/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://rerafiling.com">RERA Filing</a></h3>
+      <p>A web application for real estate <b>government compliance filing</b>, built as a dynamic platform.</p>
+      <img src="https://img.shields.io/badge/Core_PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://tanifuji.co.in">Tanifuji</a></h3>
+      <p>An <b>e-commerce platform</b> with product, order and <b>payment gateway</b> integration.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Payment_Gateway-635bff?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌍 <a href="https://global-opportunities.net">Global Opportunities</a></h3>
+      <p>Business website and <b>CRM/CMS platforms</b> with admin dashboards, APIs and CRM-integrated landing pages.</p>
+      <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React_JS-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐎 <a href="https://marwarihorses.com">Marwari Horses</a></h3>
+      <p>A rich, visual website to <b>showcase Marwari horses</b> and the stud farm to buyers and enthusiasts.</p>
+      <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://growthitm.org">Growth ITM</a></h3>
+      <p>Website for an <b>IT training institute</b>, presenting courses and admissions information.</p>
+      <img src="https://img.shields.io/badge/Core_PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📣 <a href="https://brandingidiots.com">Branding Idiots</a> and <a href="https://devtechera.com">DevTechEra</a></h3>
+      <p>Websites for <b>marketing agencies</b>, built for speed, clean design and lead generation.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏨 <a href="https://rvhospitality.in">RV Hospitality</a></h3>
+      <p>Business website for <b>hospitality products and services</b>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 Job Portal</h3>
+      <p>A <b>Core PHP job portal</b> with separate flows for employers and job seekers.</p>
+      <img src="https://img.shields.io/badge/Core_PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+    </td>
+  </tr>
+</table>
 
-YouTube : [Roaming Views](https://www.youtube.com%2F@www.youtube.com/@roaming_views)
+<details>
+<summary><b>➕ More work</b></summary>
+<br>
 
-<!---
-singhjatin08/singhjatin08 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 💳 **Registration portals** with payment gateway integration
+- 🎬 **Shree Media**: website for a media agency
+- 🧑‍💼 **The Rapid Recruiters**: website for a recruitment service
+- 🤖 **Engage AI**: AI-driven engagement tools
+- 🩺 **Dr. Rajeev Sood**: personal portfolio website for a doctor
+- 🗂️ **Itu Apt Foundation**: event registration pages and a CodeIgniter CMS with admin dashboard
+- 🌐 **[My portfolio](https://singhjatin08.github.io/developerJatin/)**: built with React
+
+</details>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=singhjatin08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa&icon_color=67e8f9" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=singhjatin08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=singhjatin08&theme=tokyonight&hide_border=true&background=0f172a&ring=a78bfa&fire=f472b6&currStreakLabel=67e8f9" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/singhjatin08/singhjatin08/output/github-snake-dark.svg"/>
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/singhjatin08/singhjatin08/output/github-snake.svg"/>
+  </picture>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://singhjatin08.github.io/developerJatin/"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/jatin-singh-2b5949179"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:gs.tem08@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.facebook.com/singhjatin08"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+  <a href="https://www.instagram.com/roaming_views_official/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.youtube.com/@roaming_views"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+</p>
+
+<p align="center"><b>Want a website that blends great design with reliable back-end functionality? Let's build it together.</b></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer wave"/>
