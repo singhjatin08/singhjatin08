@@ -24,6 +24,7 @@ I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards a
 
 - 💼 **Open to full-time opportunities** as a PHP / Laravel / WordPress / React JS developer
 - 🔭 Currently building **CRM and CMS platforms** with Laravel, PHP and React JS
+- 🤖 I build with **AI-assisted development** (Claude Code, GitHub Copilot)
 - 🎨 I design with **Photoshop** and care about UI/UX, not just working code
 - 🔍 I build **SEO-friendly, scalable** sites that help brands grow online
 - 🌱 Always learning new tools and trends in modern web development
@@ -54,7 +55,7 @@ I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards a
 | **WordPress** | Custom sites, plugins, theme customization, speed optimization |
 | **Frontend** | React JS, JavaScript (ES6+), jQuery, AJAX/JSON, HTML5, CSS3, Bootstrap, Tailwind CSS |
 | **Database** | MySQL, database design, query optimization |
-| **AI Tools** | Claude Code, GitHub Copilot, AI-assisted coding, debugging and code review |
+| **AI Tools** | Claude Code, GitHub Copilot, prompt engineering, AI-assisted coding, debugging and code review |
 | **Design** | Photoshop, UI/UX, responsive layouts |
 | **Deployment** | Git/GitHub, GoDaddy, Hostinger, live code deployment |
 
@@ -147,13 +148,14 @@ I use AI as a **co-pilot, not an autopilot**: it speeds up the routine work so I
 
 ---
 
-
 ## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://singhjatin08.github.io/developerJatin/"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/jatin-singh-2b5949179"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:gs.tem08@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="tel:+919205329258"><img src="https://img.shields.io/badge/Call-%2B91_9205329258-0ea5e9?style=for-the-badge" alt="Call +91 9205329258"/></a>
+  <a href="https://wa.me/919205329258"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +91 9205329258"/></a>
   <a href="https://www.facebook.com/singhjatin08"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
   <a href="https://www.instagram.com/roaming_views_official/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://www.youtube.com/@roaming_views"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
@@ -161,6 +163,6 @@ I use AI as a **co-pilot, not an autopilot**: it speeds up the routine work so I
 
 <p align="center"><b>Want a website that blends great design with reliable back-end functionality? Let's build it together.</b></p>
 
-<p align="center">💼 <b>Open to full-time roles</b> as a PHP, Laravel, WordPress and React JS developer. Reach me at  <a href="tel:+919205329258">+91 9205329258</a>, <a href="mailto:gs.tem08@gmail.com">gs.tem08@gmail.com</a> or on <a href="https://www.linkedin.com/in/jatin-singh-2b5949179">LinkedIn</a>.</p>
+<p align="center">💼 <b>Open to full-time roles</b> as a PHP, Laravel, WordPress and React JS developer. Reach me at <a href="tel:+919205329258">+91 9205329258</a> (call or <a href="https://wa.me/919205329258">WhatsApp</a>), <a href="mailto:gs.tem08@gmail.com">gs.tem08@gmail.com</a> or on <a href="https://www.linkedin.com/in/jatin-singh-2b5949179">LinkedIn</a>.</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer wave"/>
