@@ -14,6 +14,10 @@
   <img src="https://img.shields.io/badge/Open_to_Work-Full--Time_%26_Freelance-22c55e?style=for-the-badge" alt="Open to work - full-time and freelance"/>
 </p>
 
+<p align="center">
+  <a href="https://github.com/singhjatin08/singhjatin08/raw/main/Jatin_Singh_Resume.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%84_Download_Resume-PDF-ef4444?style=for-the-badge" alt="Download Jatin Singh's resume (PDF)"/></a>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
@@ -151,6 +155,7 @@ I use AI as a **co-pilot, not an autopilot**: it speeds up the routine work so I
 ## 🤝 Let's Connect
 
 <p align="center">
+  <a href="https://github.com/singhjatin08/singhjatin08/raw/main/Jatin_Singh_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF"/></a>
   <a href="https://singhjatin08.github.io/developerJatin/"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/jatin-singh-2b5949179"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:gs.tem08@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -163,6 +168,6 @@ I use AI as a **co-pilot, not an autopilot**: it speeds up the routine work so I
 
 <p align="center"><b>Want a website that blends great design with reliable back-end functionality? Let's build it together.</b></p>
 
-<p align="center">💼 <b>Open to full-time roles</b> as a PHP, Laravel, WordPress and React JS developer. Reach me at <a href="tel:+919205329258">+91 9205329258</a> (call or <a href="https://wa.me/919205329258">WhatsApp</a>), <a href="mailto:gs.tem08@gmail.com">gs.tem08@gmail.com</a> or on <a href="https://www.linkedin.com/in/jatin-singh-2b5949179">LinkedIn</a>.</p>
+<p align="center">💼 <b>Open to full-time roles</b> as a PHP, Laravel, WordPress and React JS developer. <a href="https://github.com/singhjatin08/singhjatin08/raw/main/Jatin_Singh_Resume.pdf">Download my resume</a> or reach me at <a href="tel:+919205329258">+91 9205329258</a> (call or <a href="https://wa.me/919205329258">WhatsApp</a>), <a href="mailto:gs.tem08@gmail.com">gs.tem08@gmail.com</a> or on <a href="https://www.linkedin.com/in/jatin-singh-2b5949179">LinkedIn</a>.</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer wave"/>
