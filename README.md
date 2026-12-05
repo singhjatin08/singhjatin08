@@ -161,6 +161,6 @@ I use AI as a **co-pilot, not an autopilot**: it speeds up the routine work so I
 
 <p align="center"><b>Want a website that blends great design with reliable back-end functionality? Let's build it together.</b></p>
 
-<p align="center">💼 <b>Open to full-time roles</b> as a PHP, Laravel, WordPress and React JS developer. Reach me at <a href="mailto:gs.tem08@gmail.com">gs.tem08@gmail.com</a> or on <a href="https://www.linkedin.com/in/jatin-singh-2b5949179">LinkedIn</a>.</p>
+<p align="center">💼 <b>Open to full-time roles</b> as a PHP, Laravel, WordPress and React JS developer. Reach me at  <a href="tel:+919205329258">+91 9205329258</a>, <a href="mailto:gs.tem08@gmail.com">gs.tem08@gmail.com</a> or on <a href="https://www.linkedin.com/in/jatin-singh-2b5949179">LinkedIn</a>.</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer wave"/>
