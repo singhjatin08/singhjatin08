@@ -24,7 +24,6 @@ I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards a
 
 - 💼 **Open to full-time opportunities** as a PHP / Laravel / WordPress / React JS developer
 - 🔭 Currently building **CRM and CMS platforms** with Laravel, PHP and React JS
-- 🤖 I build with **AI-assisted development** (Claude Code, GitHub Copilot)
 - 🎨 I design with **Photoshop** and care about UI/UX, not just working code
 - 🔍 I build **SEO-friendly, scalable** sites that help brands grow online
 - 🌱 Always learning new tools and trends in modern web development
