@@ -4,14 +4,14 @@
 
 <p align="center">
   <a href="https://singhjatin08.github.io/developerJatin/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Jatin+%F0%9F%91%8B;PHP+%2B+Laravel+Developer;WordPress+Developer+%26+Optimizer;React+JS+%2B+Responsive+UI;I+turn+ideas+into+fast%2C+scalable+websites" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Jatin+%F0%9F%91%8B;PHP+%2B+Laravel+Developer;WordPress+Developer+%26+Optimizer;React+JS+%2B+Responsive+UI;AI-Assisted+Development;I+turn+ideas+into+fast%2C+scalable+websites" alt="Typing animation" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=singhjatin08&label=Profile+Views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
   <img src="https://img.shields.io/badge/Based_in-Delhi_NCR-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Delhi NCR"/>
-  <img src="https://img.shields.io/badge/Open_to-Freelance_%26_Projects-22c55e?style=for-the-badge" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Open_to_Work-Full--Time_%26_Freelance-22c55e?style=for-the-badge" alt="Open to work - full-time and freelance"/>
 </p>
 
 ---
@@ -22,7 +22,9 @@ I'm a **PHP, Laravel and WordPress web developer** with **4+ years of experience
 
 I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards and databases** to clean **React JS** and Bootstrap interfaces, always with a focus on speed, SEO and a smooth experience on every device.
 
+- 💼 **Open to full-time opportunities** as a PHP / Laravel / WordPress / React JS developer
 - 🔭 Currently building **CRM and CMS platforms** with Laravel, PHP and React JS
+- 🤖 I build with **AI-assisted development** (Claude Code, GitHub Copilot)
 - 🎨 I design with **Photoshop** and care about UI/UX, not just working code
 - 🔍 I build **SEO-friendly, scalable** sites that help brands grow online
 - 🌱 Always learning new tools and trends in modern web development
@@ -38,6 +40,8 @@ I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards a
 
 <p align="center">
   <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter"/>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
   <img src="https://img.shields.io/badge/REST_APIs-0f172a?style=for-the-badge&logo=postman&logoColor=ff6c37" alt="REST APIs"/>
   <img src="https://img.shields.io/badge/Payment_Gateways-635bff?style=for-the-badge&logo=stripe&logoColor=white" alt="Payment gateways"/>
   <img src="https://img.shields.io/badge/SEO-16a34a?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="SEO"/>
@@ -51,8 +55,22 @@ I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards a
 | **WordPress** | Custom sites, plugins, theme customization, speed optimization |
 | **Frontend** | React JS, JavaScript (ES6+), jQuery, AJAX/JSON, HTML5, CSS3, Bootstrap, Tailwind CSS |
 | **Database** | MySQL, database design, query optimization |
+| **AI Tools** | Claude Code, GitHub Copilot, prompt engineering, AI-assisted coding, debugging and code review |
 | **Design** | Photoshop, UI/UX, responsive layouts |
 | **Deployment** | Git/GitHub, GoDaddy, Hostinger, live code deployment |
+
+---
+
+## 🤖 AI-Powered Development
+
+I use AI as a **co-pilot, not an autopilot**: it speeds up the routine work so I can spend more time on architecture, quality and the user experience.
+
+### ⚡ Development with AI
+
+- **Claude Code** for planning features, refactoring and working across a whole codebase
+- **GitHub Copilot** for faster boilerplate, tests and inline suggestions
+- AI-assisted **debugging, code review and documentation**
+- Every AI-generated change is **reviewed, tested and secured** by me before it ships
 
 ---
 
@@ -162,5 +180,7 @@ I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards a
 </p>
 
 <p align="center"><b>Want a website that blends great design with reliable back-end functionality? Let's build it together.</b></p>
+
+<p align="center">💼 <b>Open to full-time roles</b> as a PHP, Laravel, WordPress and React JS developer. Reach me at <a href="mailto:gs.tem08@gmail.com">gs.tem08@gmail.com</a> or on <a href="https://www.linkedin.com/in/jatin-singh-2b5949179">LinkedIn</a>.</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer wave"/>
