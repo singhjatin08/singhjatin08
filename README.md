@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/singhjatin08/singhjatin08/raw/main/Jatin_Singh_Resume.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%84_Download_Resume-PDF-ef4444?style=for-the-badge" alt="Download Jatin Singh's resume (PDF)"/></a>
+  <a href="https://github.com/singhjatin08/singhjatin08/raw/main/JATIN-SINGH-PHP-Web-Developer.pdf"><img src="https://img.shields.io/badge/%F0%9F%93%84_Download_Resume-PDF-ef4444?style=for-the-badge" alt="Download Jatin Singh's resume (PDF)"/></a>
 </p>
 
 ---
