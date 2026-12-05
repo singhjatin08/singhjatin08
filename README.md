@@ -147,25 +147,6 @@ I use AI as a **co-pilot, not an autopilot**: it speeds up the routine work so I
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=singhjatin08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa&icon_color=67e8f9" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=singhjatin08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=singhjatin08&theme=tokyonight&hide_border=true&background=0f172a&ring=a78bfa&fire=f472b6&currStreakLabel=67e8f9" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/singhjatin08/singhjatin08/output/github-snake-dark.svg"/>
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/singhjatin08/singhjatin08/output/github-snake.svg"/>
-  </picture>
-</p>
-
----
 
 ## 🤝 Let's Connect
 
