@@ -54,7 +54,7 @@ I work on both sides of the stack, from secure **REST APIs, CRM/CMS dashboards a
 | **WordPress** | Custom sites, plugins, theme customization, speed optimization |
 | **Frontend** | React JS, JavaScript (ES6+), jQuery, AJAX/JSON, HTML5, CSS3, Bootstrap, Tailwind CSS |
 | **Database** | MySQL, database design, query optimization |
-| **AI Tools** | Claude Code, GitHub Copilot, prompt engineering, AI-assisted coding, debugging and code review |
+| **AI Tools** | Claude Code, GitHub Copilot, AI-assisted coding, debugging and code review |
 | **Design** | Photoshop, UI/UX, responsive layouts |
 | **Deployment** | Git/GitHub, GoDaddy, Hostinger, live code deployment |
 
